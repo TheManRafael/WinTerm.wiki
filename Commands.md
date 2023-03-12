@@ -13,7 +13,7 @@ Arguments for netsh:
 > > **Shows certain network information** \
 > > **Usage:**
 > > > **-an to show avalibal networks** \
-> > > **-os show know password of a give network**
+> > > **-np show know password of a give network**
 
 > **-ddos:**
 > > **Warning: This is Illegal if you use this for devices where you have no permission. The Developer is not taking any responsablility if you use this in a Illegal way.** \
