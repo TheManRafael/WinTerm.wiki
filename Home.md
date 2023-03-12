@@ -1,4 +1,4 @@
-### WinTerm wiki!
+## WinTerm wiki!
 Welcome to WinTerm Wiki
 
 ## Information
