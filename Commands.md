@@ -1,7 +1,3 @@
-## WinTerm wiki!
-Welcome to WinTerm Wiki \
-WinTerm is a Linux like Terminal in Windows. Also built-in programs for cybersecurity.
-
 ## Netsh
 Netsh can have commands for networking and connections \
 Arguments for netsh: 
